@@ -8,6 +8,9 @@ Lukas Kuhn, Lucas Maes, Giuseppe Serra, Quentin Le Lidec, Yann LeCun, Randall Ba
 [![Project Page](assets/badge-project-page.svg)](https://levjepa.github.io)
 [![Model on Hugging Face](https://huggingface.co/datasets/huggingface/badges/resolve/main/model-on-hf-md.svg)](https://huggingface.co/galilai-group/LeVJEPA-1.5-Large)
 
+
+**NEW:** [LeVJEPA scaling laws](https://arxiv.org/abs/2612.06223)!
+
 ## What is LeVJEPA?
 
 Self-supervised video pretraining has so far relied on architectural machinery to avoid representation collapse:
@@ -214,6 +217,20 @@ notebooks/                   training workshop and feature visualization of the 
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2608.27395},
+}
+```
+
+If you use the Muon-optimized version please also cite:
+
+```bibtex
+@misc{liu2026scalinglawsendtoendlevjepa,
+      title={Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning}, 
+      author={Andy Zeyi Liu and Haoran Sun and Yagiz Devre and Lukas Kuhn and Michael Li and Lucas Maes and Lucas Baker and Randall Balestriero and John Sous},
+      year={2026},
+      eprint={2612.06223},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.06223}, 
 }
 ```
 
